@@ -13,6 +13,12 @@
         android:theme="@style/Theme.Dama"
         tools:targetApi="31">
         <activity
+            android:name=".delete_costumer"
+            android:exported="false" />
+        <activity
+            android:name=".create_costumer"
+            android:exported="false" />
+        <activity
             android:name=".list_costumer"
             android:exported="false" />
         <activity

@@ -12,7 +12,7 @@
         android:id="@+id/logo"
         android:layout_width="150dp"
         android:layout_height="200dp"
-        android:src="@drawable/buton"
+        android:src="@drawable/f7"
         android:layout_centerHorizontal="true"
         />
 

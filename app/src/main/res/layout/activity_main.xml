@@ -5,13 +5,14 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@drawable/f6"
     >
 
 
         <ImageView
             android:layout_width="300dp"
             android:layout_height="200dp"
-            android:src="@drawable/buton"
+            android:src="@drawable/f7"
             android:layout_centerHorizontal="true"
             android:layout_marginTop="150dp">
 
@@ -21,7 +22,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="ART DIGITAL MEDIA"
+            android:text="MY KISAH"
             android:textColor="@color/black"
             android:layout_marginTop="100dp"
             android:textSize="20dp"
@@ -34,7 +35,7 @@
             android:id="@+id/teks"
             android:layout_width="300dp"
             android:layout_height="wrap_content"
-            android:text="Seni Digital adalah praktik menciptakan dan mempresentasikan karya seni menggunakan teknologi.\n Istilah lain yang sering digunakan adalah “seni komputer” atau “seni multimedia"
+            android:text="saya seorang manusia biasa yang kesepian gaada yang bisa dibanggain dari saya sekian terima kasih"
             android:layout_centerHorizontal="true"
             android:layout_marginTop="400dp"
             android:textAlignment="center"
@@ -49,7 +50,7 @@
             android:layout_width="100dp"
             android:layout_height="wrap_content"
             android:layout_centerHorizontal="true"
-            android:text="BACK"
+            android:text="login"
             android:layout_below="@id/teks"
             android:layout_marginTop="60dp"
             android:backgroundTint="@color/black">
